@@ -1,4 +1,5 @@
 
+
 function insert(num) {
     document.getElementById('resultado').innerHTML += num;
 }
@@ -39,7 +40,6 @@ function calcular() {
     }
 }
 
-// Controle pelo teclado
 document.addEventListener('keydown', function(event) {
     const tecla = event.key;
 
