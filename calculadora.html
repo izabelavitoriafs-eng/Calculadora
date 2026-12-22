@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <link rel="stylesheet" href="style.css">
-    
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora</title>
@@ -13,36 +13,35 @@
         <h1>Izabela Vitoria</h1>
         <div class="calculadora">
             <h1>Calculadora</h1>
-            <p id="resultado"></p>
+            <p id="resultado" aria-live="polite" aria-label="Resultado da calculadora"></p>
             <table>
                 <tr>
-                    <td><button class="botao" onclick="clean()"> c </button></td>
-                    <td><button class="botao" onclick="back()"> < </button></td>
-                    <td><button class="botao" onclick="insert('/')"> / </button></td>
-                    <td><button class="botao" onclick="insert('*')"> * </button></td>
+                    <td><button class="botao" aria-label="Limpar" onclick="clean()"> c </button></td>
+                    <td><button class="botao" aria-label="Apagar último caractere" onclick="back()"> < </button></td>
+                    <td><button class="botao" aria-label="Dividir" onclick="insert('/')"> / </button></td>
+                    <td><button class="botao" aria-label="Multiplicar" onclick="insert('*')"> * </button></td>
                 </tr>
                 <tr>
                     <td><button class="botao" onclick="insert('7')"> 7 </button></td>
                     <td><button class="botao" onclick="insert('8')"> 8 </button></td>
                     <td><button class="botao" onclick="insert('9')"> 9 </button></td>
-                    <td><button class="botao" onclick="insert('-')"> - </button></td>
+                    <td><button class="botao" aria-label="Subtrair" onclick="insert('-')"> - </button></td>
                 </tr>
                 <tr>
                     <td><button class="botao" onclick="insert('4')"> 4 </button></td>
                     <td><button class="botao" onclick="insert('5')"> 5 </button></td>
                     <td><button class="botao" onclick="insert('6')"> 6 </button></td>
-                    <td><button class="botao" onclick="insert('+')"> + </button></td>
+                    <td><button class="botao" aria-label="Somar" onclick="insert('+')"> + </button></td>
                 </tr>
                 <tr>
                     <td><button class="botao" onclick="insert('1')"> 1 </button></td>
                     <td><button class="botao" onclick="insert('2')"> 2 </button></td>
                     <td><button class="botao" onclick="insert('3')"> 3 </button></td>
-                    <td rowspan="2"><button class="botao" style="height: 106px;" onclick="calcular()">=</button></td>
+                    <td rowspan="2"><button class="botao" style="height: 106px;" aria-label="Calcular resultado" onclick="calcular()">=</button></td>
                 </tr>
                 <tr>
                     <td colspan="2"><button class="botao" style="width: 106px;" onclick="insert('0')"> 0 </button></td>
-                    <td><button class="botao" onclick="insert('.')"> . </button ></td>
-
+                    <td><button class="botao" onclick="insert('.')"> . </button></td>
                 </tr>
             </table>
         </div>
